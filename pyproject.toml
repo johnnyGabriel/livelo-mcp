@@ -1,0 +1,12 @@
+[project]
+name = "math-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "crewai>=0.165.1",
+    "crewai-tools[mcp]>=0.62.3",
+    "mcp>=1.13.1",
+    "requests>=2.32.5",
+]
